@@ -1,0 +1,5 @@
+{
+  "name": "DND AI Dungeon Master",
+  "description": "A comprehensive D&D 5e virtual Dungeon Master companion with character sheet management, automated dice rolling, and immersive AI storytelling powered by Gemini.",
+  "requestFramePermissions": []
+}
